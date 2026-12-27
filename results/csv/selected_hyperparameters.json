@@ -1,0 +1,20 @@
+{
+  "Tuned Hist Gradient Boosting": {
+    "model__learning_rate": 0.05,
+    "model__max_iter": 200,
+    "model__max_leaf_nodes": 7,
+    "model__min_samples_leaf": 100
+  },
+  "Tuned KNN": {
+    "model__n_neighbors": 500,
+    "model__weights": "uniform"
+  },
+  "Tuned Random Forest Regression": {
+    "model__max_depth": 8,
+    "model__max_features": 0.3,
+    "model__min_samples_leaf": 50
+  },
+  "Tuned Ridge Regression": {
+    "model__alpha": 600.0
+  }
+}
